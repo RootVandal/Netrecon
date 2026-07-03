@@ -1,0 +1,3 @@
+# Runtime has zero dependencies - stdlib only (socket, argparse, concurrent.futures).
+# These are dev-only:
+pytest>=7.0
